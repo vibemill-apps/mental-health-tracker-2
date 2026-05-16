@@ -45,3 +45,4 @@ export const ageGroupBreakdown = [
   { group: '35-64', anxietyRate: 30, depressionRate: 26, suicidalRate: 8 },
   { group: '65+', anxietyRate: 22, depressionRate: 18, suicidalRate: 5 },
 ];
+// good enough
