@@ -8,7 +8,7 @@ export default function DashboardPage() {
   const [filter, setFilter] = useState<'all' | 'children' | 'adults'>('all');
 
   return (
-    <div className="min-h-screen bg-slate-1000 text-white p-6">
+    <div className="min-h-screen bg-slate-900 text-white p-6">
       {/* Header */}
       <header className="mb-8">
         <div className="flex items-center justify-between">
